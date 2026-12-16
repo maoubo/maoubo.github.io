@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Oubo Ma"
-excerpt: "Zhejiang University; NESA Lab"
+excerpt: "Tianjin University"
 author_profile: true
 redirect_from: 
   - /about/
@@ -17,9 +17,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Oubo Ma, a Ph.D. candidate at Zhejiang University's NESA Lab, advised by Prof. [Shouling Ji](https://scholar.google.com.hk/citations?user=5HoF_9oAAAAJ&hl=zh-CN&oi=ao). 
-My research is dedicated to AI security, with a dual focus on safeguarding both reinforcement learning systems and large language models against adversarial threats. 
-I am currently on the job market and actively seeking new opportunities in AI safety and cybersecurity.
+Hi, I'm Oubo Ma, an Assistant Professor at Tianjin University. Before that, I received my Ph.D. degree from Zhejiang University. 
+My research is dedicated to AI security, with a dual focus on safeguarding reinforcement learning systems and large language models against adversarial threats. 
+I collaborate closely with Prof. [Shouling Ji](https://scholar.google.com.hk/citations?user=5HoF_9oAAAAJ&hl=zh-CN&oi=ao) and Prof. [Yingjie Xia](https://scholar.google.com.hk/citations?user=lWN9EjkAAAAJ&hl=zh-CN&oi=ao).
+
+We are looking for self-motivated Ph.D. and Master's students to join our group. 
+Beyond that, if you have any questions, ideas, or anything you'd like to discuss, please feel free to reach out!
 
 # 📝 Conference Publications 
 - [The Shape of Ownership: Verifying LLM Provenance through Semantic Structures.](https://arxiv.org/pdf/2609.02553) Zhongrui Sun, Jiahao Chen, **Oubo Ma**, Yuwen Pu, Zhou Feng, Haibo Hu, Shouling Ji. **AAAI 2027**. 
@@ -46,6 +49,6 @@ I am currently on the job market and actively seeking new opportunities in AI sa
 - [Sleeping Secrets: How Fine-Tuning Reawakens Privacy Risks in Language Models.](https://arxiv.org/pdf/2610.01365) Jianhong Li, Jiahao Chen, Yuwen Pu, Chunyi Zhou, **Oubo Ma**, Zhou Feng, Hangtao Zhang, Jichao Bi, Chunqiang Hu. **2026**. 
 
 # 📖 Educations
-- *2022.09 - Present*, PH.D., Zhejiang University. 
-- *2019.09 - 2022.06*, M.E., Hangzhou Normal University. 
-- *2015.09 - 2019.06*, B.E., Wenzhou University. 
+- *2022 - 2026*, PH.D., Zhejiang University. 
+- *2019 - 2022*, M.E., Hangzhou Normal University. 
+- *2015 - 2019*, B.E., Wenzhou University. 
