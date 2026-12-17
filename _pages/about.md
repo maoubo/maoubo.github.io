@@ -25,6 +25,7 @@ We are looking for self-motivated Ph.D. and Master's students to join our group.
 Beyond that, if you have any questions, ideas, or anything you'd like to discuss, please feel free to reach out!
 
 # 📝 Conference Publications 
+- EvoTrace: Benchmarking Self-Evolving Agents on Procedural Tasks through Experience-to-Behavior Tracing. Ruixiao Lin, Qingming Li, Baiqi Wu, **Oubo Ma**, Xinhao Deng, Shouling Ji. **ICLR 2027**. 
 - [The Shape of Ownership: Verifying LLM Provenance through Semantic Structures.](https://arxiv.org/pdf/2609.02553) Zhongrui Sun, Jiahao Chen, **Oubo Ma**, Yuwen Pu, Zhou Feng, Haibo Hu, Shouling Ji. **AAAI 2027**. 
 - [A Finger on the Scale: Covert Policy Steering through Agentic Skills.](https://arxiv.org/pdf/2609.02564) Jiarui Li, Jiahao Chen, Chunyi Zhou, Yuwen Pu, **Oubo Ma**, Zhou Feng, Chunqiang Hu, Shouling Ji. **AAAI 2027**. 
 - [IntraGuard: Committee-Side Defenses Against Review Outsourcing to Commercial Chatbots.](https://arxiv.org/pdf/2605.05271) **Oubo Ma**, Ruixiao Lin, Jiahao Chen, Yuan Su, Yong Yang, Shouling Ji. **CCS 2026**. 
